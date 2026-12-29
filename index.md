@@ -53,6 +53,7 @@ The app developer never receives your video.
 - To show your history, progress charts, streak, widgets and watch data
 - To enforce daily usage limits (gradings per day, chat messages per grading)
 - To read and respond to feedback you send
+- To show the developer and dojos how the app is being used (see [section 5](#5-who-we-share-it-with))
 
 ## 5. Who we share it with
 
@@ -63,7 +64,11 @@ The app relies on these services, and only shares information with them as neede
 - **Apple Maps:** when you search for your dojo, the zip code you type is sent to Apple's map service to find nearby schools. [Apple privacy policy](https://www.apple.com/legal/privacy/)
 - **YouTube and your dojo's website:** after you pick a dojo, the app looks for its form videos by visiting the dojo's website and YouTube pages, including a YouTube search for the dojo's name and city. Reference videos are YouTube links, and the app loads them from YouTube to play or measure them. These sites see these visits like any other visit, including your IP address. No account information is sent to them.
 
-We do not sell your information or share it with advertisers. We do not use analytics or tracking tools.
+- **Your dojo:** FormScore has a dashboard for dojos. If your dojo has a login for it, that login can access the profile (name, belt rank, dojo and its form list) and grading history of students who picked that dojo. The dashboard shows them as group charts. It doesn't give access to your email address, your password, your videos or what you typed in the coach chat.
+
+The app developer can also see profiles, grading history and feedback messages, to run the app and see how it is used.
+
+We do not sell your information or share it with advertisers. We do not use outside analytics or tracking tools.
 
 ## 6. How long we keep it
 
