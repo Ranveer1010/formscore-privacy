@@ -2,13 +2,15 @@
 title: FormScore Privacy Policy
 ---
 
-*Last updated: December 28, 2026*
+*Last updated: December 29, 2026*
 
 FormScore ("the app") gives Taekwondo students automatic feedback on videos of their forms. This policy explains what information the app collects, how it is used, who it is shared with, and how you can delete it.
 
 FormScore shows no ads, and it does not sell your information.
 
 ## 1. Information we collect
+
+This section is about people with an account. Children under 13 use the app without one, and we don't collect information about them; see [section 8](#8-children).
 
 **Account information**
 - Your email address and password, used to create and sign in to your account. Passwords are handled by Firebase Authentication. The app developer cannot see your password.
@@ -63,7 +65,7 @@ The app relies on these services, and only shares information with them as neede
 - **Anthropic (Claude API):** only if you use the coach chat. Receives your chat messages and that grading's form name, belt rank, scores and written feedback, and returns replies. [Anthropic privacy policy](https://www.anthropic.com/legal/privacy)
 - **Apple Maps:** when you search for your dojo, the zip code you type is sent to Apple's map service to find nearby schools. [Apple privacy policy](https://www.apple.com/legal/privacy/)
 - **YouTube and your dojo's website:** after you pick a dojo, the app looks for its form videos by visiting the dojo's website and YouTube pages, including a YouTube search for the dojo's name and city. Reference videos are YouTube links, and the app loads them from YouTube to play or measure them. These sites see these visits like any other visit, including your IP address. No account information is sent to them.
-
+- **Cloudflare (cdnjs):** the Flappy Bird waiting game loads part of its code from here. It sees this like any other visit, including your IP address. [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/)
 - **Your dojo:** FormScore has a dashboard for dojos. If your dojo has a login for it, that login can access the profile (name, belt rank, dojo and its form list) and grading history of students who picked that dojo. The dashboard shows them as group charts. It doesn't give access to your email address, your password, your videos or what you typed in the coach chat.
 
 The app developer can also see profiles, grading history and feedback messages, to run the app and see how it is used.
@@ -85,7 +87,19 @@ We do not sell your information or share it with advertisers. We do not use outs
 
 ## 8. Children
 
-FormScore may be used by Taekwondo students who are under 18. If you are under 13, a parent or guardian should set up and use the app with you. If you are a parent and believe your child has given us information without your consent, contact us and we will delete it.
+FormScore may be used by Taekwondo students who are under 18.
+
+Before someone can create an account, the app asks for their birth month and year. The date is only used on the phone to work out their age. It is not saved or sent to us. If they are under 13, the phone remembers only that.
+
+**Children under 13 use FormScore without an account, after a parent or guardian allows it on the phone.** In that mode:
+
+- We don't ask for a name, email address or dojo, and nothing about the child is sent to us, to their dojo or to the services in [section 5](#5-who-we-share-it-with).
+- Videos are graded on the phone and never uploaded.
+- The belt rank, scores, feedback and streak are only saved on that phone (and shown on its widgets and paired Apple Watch). The phone's own backups may include them.
+- The coach chat, dojo search, YouTube links, feedback form and the Flappy Bird game are turned off.
+- **Settings > Erase Everything and Leave** deletes all of it.
+
+If you are a parent and believe your child has given us information, for example by creating an account, contact us and we will delete it.
 
 ## 9. Security
 
